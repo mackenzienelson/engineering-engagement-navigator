@@ -134,8 +134,8 @@ Built by a Penn State College of Engineering student team, Fall 2026:
 
 - Advait Prakash Biju
 - Vanisha Gupta
-- Mackenzie Nelson (front end and database integration)
-- Advait Sadineni (labeled the evaluation set)
+- Mackenzie Nelson
+- Advait Sadineni
 - Christian Schmitz
 - Ali Shamji
 - Ariana Sookoo
